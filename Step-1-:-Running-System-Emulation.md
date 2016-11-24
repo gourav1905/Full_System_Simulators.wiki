@@ -11,6 +11,7 @@ Challenges :-
 * Check the programs to simulate
 * Simulate some million instructions using --debug-help options
 * Get the desired performance matrices in separate files
+* What sort of pipelining is used ? is it architecture dependent or CPU dependent ?
 
 * Compare the matrices
 
