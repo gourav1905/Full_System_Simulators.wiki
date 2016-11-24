@@ -15,5 +15,5 @@ Challenges :-
 * Compare the matrices
 
 ### Note :- 
-For help visit http://pages.cs.wisc.edu/~markhill/cs757/Spring2016/wiki/index.php?n=Main.Homework3
-For Trace Debugging http://www.gem5.org/Trace_Based_Debugging
+* For help visit http://pages.cs.wisc.edu/~markhill/cs757/Spring2016/wiki/index.php?n=Main.Homework3
+* For Trace Debugging http://www.gem5.org/Trace_Based_Debugging
