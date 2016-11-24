@@ -10,3 +10,5 @@
 # Findings
 1. Since SE mode has no scheduler, it can't effectively implement threads or multiple workloads
    As it requires thread scheduler, or some kind of program scheduler
+
+   So, For multithreading programs we need to implement them on FS mode +
