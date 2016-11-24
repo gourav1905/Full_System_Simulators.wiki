@@ -8,5 +8,5 @@
 1. Non-Blocking Caches
 
 # Findings
-1. Since SE mode has no scheduler, it can't effectively implem threads or multiple workloads
+1. Since SE mode has no scheduler, it can't effectively implement threads or multiple workloads
    As it requires thread scheduler, or some kind of program scheduler
