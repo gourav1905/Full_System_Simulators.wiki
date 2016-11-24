@@ -18,7 +18,7 @@ Challenges :-
 ### Misc : 
 * Look out for using Ruby for cache coherence protocols
 * Something for M5Pthreads since we are using system call emulation
-* What about Threads and cores ?
+* What about Threads and cores ? Pipeline ? MultiProcessing ?
 
 ### Note :- 
 * For help visit http://pages.cs.wisc.edu/~markhill/cs757/Spring2016/wiki/index.php?n=Main.Homework3
