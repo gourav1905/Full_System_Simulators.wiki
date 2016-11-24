@@ -14,3 +14,5 @@
    So, For multi-threading programs we need to implement them on FS mode +
    and I think this holds for the multiprogrammed environment as well
    http://gem5.org/Multiprogrammed_workloads
+   > There is SMT mode in SE but in that we need to specify multiple workloads. No. of threads is equal to no. of workloads
+
