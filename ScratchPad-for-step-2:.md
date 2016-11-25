@@ -6,6 +6,8 @@
 > Use m5term instead of telnet, though a bit similar but functionally m5term is better
 
 #### Running a script automatically
+* Add the benchmarks binary to the disk img
+* create a .rcS script and pass it
 
 #### Running a script mannually
 * To Add Files to the disk image
