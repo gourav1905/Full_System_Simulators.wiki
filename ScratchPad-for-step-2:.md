@@ -1,6 +1,10 @@
 ## Connecting via telnet
 * To escape use escape chars ctrl + ] (^]) and then quit
 
+> Exit from m5term $m5 exit
+
+> Use m5term instead of telnet, though a bit similar but functionally m5term is better
+
 #### Running a script automatically
 
 #### Running a script mannually
