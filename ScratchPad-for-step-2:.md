@@ -5,9 +5,11 @@
 
 #### Running a script mannually
 * To Add Files to the disk image
->  cd full_system_images/disks <
-> mkdir tempmountdir <
-sudo /bin/mount -o loop,offset=32256 arm-ubuntu-natty-headless.img tempmountdir
+>  cd full_system_images/disks 
+
+> mkdir tempmountdir 
+
+> sudo /bin/mount -o loop,offset=32256 arm-ubuntu-natty-headless.img tempmountdir
 cd tempmountdir
 
 # Unmount prior to using the modified 
